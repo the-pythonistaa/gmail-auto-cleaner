@@ -4,6 +4,8 @@ A free script that moves old promotional emails to Trash once a week. It runs in
 
 **No coding needed.** Setup is copy, paste and two clicks of Run.
 
+> **Early version.** This is new, so please read the preview carefully before you start it. If you can, try it on a spare Gmail account first.
+
 ## What it does
 
 - Cleans **promotions older than 30 days**. Social emails, old OTP codes and senders you choose are optional, and off to begin with.
@@ -70,6 +72,16 @@ Open Trash in Gmail, and move it to your inbox within 30 days. Add the **Keep** 
 
 **Will it stop new junk arriving?**
 No. For that, use **Manage subscriptions** in Gmail's left menu.
+
+## Feedback
+
+Found a problem, or got stuck during setup? [Open an issue](https://github.com/the-pythonistaa/gmail-auto-cleaner/issues/new) and say:
+
+- what you were doing (preview, start or something else)
+- what the log said
+- what you expected to happen
+
+Please remove email addresses, subjects, OTPs and other personal details before you post a log or screenshot. Issues are public.
 
 ## Licence
 
